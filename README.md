@@ -1,29 +1,49 @@
-# CryptoHack Solutions
+# 🔐 CryptoHack Solutions  (Madhan.M)(27thEncoder)
 
-**My Python solve scripts for CryptoHack, built from scratch without shortcut libraries.
-Actual crypto{...} flags are omitted—run the scripts locally to generate them.
-i felt the challenges from challenge 7 to 10 are quiet hard..so sharing my files.....**
+![Python](https://www.python.org/)
 
-# Progress
+Pure Python solve scripts for [CryptoHack](https://cryptohack.org) challenges—implemented from scratch without relying on `pwntools` or external solver shortcuts.
 
-• [x] 01. Introduction to CryptoHack (10/10)
-• [ ] 02. General
-• [ ] 03. Mathematics
-• [ ] 04. Symmetric Ciphers
-• [ ] 05. Public-Key Cryptography
+> **Note:** Hardcoded `crypto{...}` flags are omitted from all scripts. Execute any `.py` file locally to output the flag.
 
-# Repository Index
+---
+
+## 📊 Track Progress
+
+| # | Track | Status | Completed | Directory |
+| :--- | :--- | :---: | :---: | :--- |
+| **01** | Introduction to CryptoHack | ✅ Completed | `10 / 10` | [`01-introduction/`](./01-introduction) |
+| **02** | General | 🔄 Up Next | `0 / 18` | `02-general/` |
+| **03** | Mathematics | ⬜ Pending | `0 / 18` | `03-mathematics/` |
+| **04** | Symmetric Ciphers | ⬜ Pending | `0 / 28` | `04-symmetric-ciphers/` |
+| **05** | Public-Key Cryptography | ⬜ Pending | `0 / 32` | `05-public-key/` |
+
+---
+
+## 🗂️ Challenge Index
+
+### `01-introduction/` (i felt challenges from 7 to 10 are the best one,s to share.....
 
 
-01-introduction/
+| # | Challenge Name | Script | 
+| :---: | :--- | :--- |
+| 07 | XOR Starter | [`07_xor_starter.py`](./01-introduction/07_xor_starter.py) |
+| 08 | XOR Properties | [`08_xor_properties.py`](./01-introduction/08_xor_properties.py) |
+| 09 | Favourite Byte | [`09_favourite_byte.py`](./01-introduction/09_favourite_byte.py) |
+| 10 | You either know, XOR you don't | [`10_you_either_know_xor_you_dont.py`](./01-introduction/10_you_either_know_xor_you_dont.py) |
 
-• 07_xor_starter.py
-• 08_xor_properties.py
-• 09_favourite_byte.py
-• 10_you_either_know_xor_you_dont.py
+---
 
-# Usage : 
+## ⚙️ Local Execution
 
-bash
+```bash
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+# Run any solver directly
 python3 01-introduction/10_you_either_know_xor_you_dont.py
-Use code with caution.
+```
+
+### Dependencies
+* **Introduction & General:** Standard Python 3 (`sys`, `base64`)
+* **Upcoming Tracks (Math / AES / RSA):** `pycryptodome` (`pip install pycryptodome`)
