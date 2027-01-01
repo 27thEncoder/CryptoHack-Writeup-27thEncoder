@@ -3,6 +3,7 @@
 ![Python](https://www.python.org/)
 
 Pure Python solve scripts for [CryptoHack](https://cryptohack.org) challenges—implemented from scratch without relying on `pwntools` or external solver shortcuts.
+Made Just Because CryptoHack removed the restriction on writeups in late 2026......
 
 > **Note:** Hardcoded `crypto{...}` flags are omitted from all scripts. Execute any `.py` file locally to output the flag.
 
