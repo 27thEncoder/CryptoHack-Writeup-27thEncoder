@@ -37,8 +37,8 @@ Pure Python solve scripts for [CryptoHack](https://cryptohack.org) challenges—
 ## ⚙️ Local Execution
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/27thEncoder/CryptoHack-Writeup-27thEncoder/
+cd CryptoHack-Writeup-27thEncoder
 
 # Run any solver directly
 python3 01-introduction/10_you_either_know_xor_you_dont.py
